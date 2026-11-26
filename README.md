@@ -23,7 +23,13 @@ Buka http://localhost:8501.
 4. Regresi logistik: `LogisticRegression(solver="lbfgs")` vs `SGDClassifier(loss="log_loss")` pada semua fitur dan pada fitur PCA.
 
 ## Catatan
-- Nama dan NIM penyusun diubah di satu tempat: konstanta `PENYUSUN` di `utils.py`.
 - Hasil L-BFGS deterministik dan sama dengan notebook. SGD bersifat stokastik sehingga iterasi dan metriknya bisa berbeda
   antar versi scikit-learn/lingkungan. Untuk mereproduksi baris SGD semua fitur seperti pada notebook awal, gunakan `scikit-learn==1.5.2`.
-"# ML-HeartDisease" 
+- Nama dan NIM penyusun yang tampil di website diatur di satu tempat: konstanta `PENYUSUN` di `utils.py`.
+
+## Penyusun
+| Nama | NIM |
+|---|---|
+| Yogi Firman Firdaus | 241011400458 |
+| Dhasya Adrian Maulana | 241011400462 |
+| Muhammad Furqan | 241011402893 |
